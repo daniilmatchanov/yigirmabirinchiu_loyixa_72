@@ -1,0 +1,27 @@
+header,nav,section,footer{
+    border: 1px solid yellow;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 5px;
+}
+header{
+    background-color: aquamarine;
+}
+header h1{
+    text-align: center;
+}
+nav {
+    background-color: rgb(255, 0, 191);
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+section{
+    background-color: rgb(0, 204, 255);
+}
+footer{
+    background-color: cadetblue;
+}
